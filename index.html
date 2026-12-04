@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08080d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sensi">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>FREE STYLE SENSI 2026 PRO</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+<style>
+:root{--bg:#07070b;--panel:#111118;--panel2:#17131a;--red:#ff1744;--pink:#ff6482;--txt:#f7f5f7;--muted:#aaa3ac;--line:#3a1722;--green:#4ade80}
+*{box-sizing:border-box}
+body{margin:0;padding:15px;background:radial-gradient(ellipse at 50% -10%,#4a0b20 0,transparent 45%),var(--bg);color:var(--txt);font-family:Vazirmatn,Tahoma,sans-serif;max-width:620px;margin-inline:auto;min-height:100vh}
+button,select,input{font:inherit}
+.hero{padding:27px 14px 22px;text-align:center;border:1px solid var(--red);border-radius:21px;background:linear-gradient(145deg,#260713,#0d0b12);box-shadow:0 0 25px #ff174433,inset 0 0 25px #ff174411;margin-bottom:14px}
+.hero h1{font:900 23px Orbitron,sans-serif;direction:ltr;margin:0;text-shadow:0 0 9px var(--red),0 0 24px var(--red)}
+.hero p{font-size:12px;color:#d4cbd0;margin:10px 0}
+.pill{display:inline-block;border:1px solid var(--red);border-radius:30px;padding:5px 13px;color:var(--pink);font-size:10px;letter-spacing:1px}
+.topbar{display:flex;gap:8px;margin-bottom:13px}
+.topbar button{flex:1}
+.card{background:linear-gradient(145deg,#17151c,#0e0e14);border:1px solid var(--line);border-radius:16px;padding:15px;margin-bottom:13px;box-shadow:0 8px 24px #0005}
+h2{font-size:14px;color:var(--pink);margin:0 0 12px}
+.sub{font-size:11px;color:var(--muted);line-height:1.9;margin:-5px 0 11px}
+select,input[type=text]{width:100%;padding:12px;border-radius:10px;background:#09090e;color:white;border:1px solid #48202d;margin:5px 0 10px}
+select:focus,input:focus{outline:none;border-color:var(--red)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opts button,.smallbtn{flex:1;min-width:28%;padding:10px 7px;border-radius:10px;background:#09090f;color:#ddd;border:1px solid #43202b;font-size:12px}
+.opts button.on,.smallbtn.on{background:linear-gradient(110deg,#a9002b,#ff1744);border-color:#ff6680;color:white;box-shadow:0 0 12px #ff174433}
+.field{margin:13px 0}
+.field label{display:flex;justify-content:space-between;font-size:12px;margin-bottom:7px;gap:10px}
+.field output{color:var(--pink);font-weight:800;direction:ltr}
+input[type=range]{width:100%;accent-color:var(--red)}
+.info{font-size:11px;color:var(--muted);line-height:1.9}
+.primary,.secondary{width:100%;padding:14px;border:0;border-radius:12px;color:white;font-weight:800;margin:5px 0}
+.primary{background:linear-gradient(100deg,#a9002b,#ff1744);box-shadow:0 0 20px #ff174444}
+.secondary{background:#260b16;border:1px solid var(--red)}
+.result{display:none}.result.show{display:block;animation:up .35s ease}
+@keyframes up{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}
+.result-head{text-align:center;padding:13px;border:1px solid #592033;border-radius:12px;background:#100910;margin-bottom:13px}
+.result-head strong{font:900 16px Orbitron,sans-serif;direction:ltr;display:block;color:white}
+.result-head span{font-size:11px;color:var(--pink)}
+.stat{background:#09090f;padding:11px;border-radius:10px;margin:9px 0}
+.stathead{display:flex;justify-content:space-between;font-size:12px;margin-bottom:8px}
+.stathead b{font:900 18px Orbitron;color:white}
+.track{height:8px;background:#35101d;border-radius:20px;overflow:hidden}
+.track i{display:block;height:100%;background:linear-gradient(90deg,#a9002b,#ff1744,#ff8299);border-radius:20px}
+.meta{display:flex;justify-content:space-between;gap:10px;background:#09090f;border:1px dashed #74233a;border-radius:10px;padding:11px;margin-top:9px;font-size:12px}
+.meta b{color:var(--pink);direction:ltr}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:13px}
+.actions button{padding:12px 6px;border-radius:10px;border:1px solid var(--red);background:#260b16;color:white;font-size:12px;font-weight:700}
+.feedback button{font-size:11px}
+.foot{text-align:center;color:#716b73;font-size:10px;padding:15px}
+[hidden]{display:none!important}
+@media(max-width:380px){body{padding:10px}.hero h1{font-size:19px}.grid2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="hero">
+<h1>FREE STYLE SENSI</h1>
+<p data-i18n="subtitle">سنس هوشمند هدشات فری فایر • نسخه حرفه‌ای ۲۰۲۶</p>
+<span class="pill">SMART HEADSHOT GENERATOR · 2026 PRO</span>
+</header>
+
+<div class="topbar">
+<button class="smallbtn on" id="faBtn">فارسی</button>
+<button class="smallbtn" id="enBtn">English</button>
+</div>
+
+<section class="card">
+<h2 data-i18n="deviceTitle">📱 انتخاب برند و مدل گوشی</h2>
+<input id="search" type="text" data-placeholder="search" placeholder="جست‌وجوی مدل گوشی...">
+<div class="grid2">
+<div><div class="info" data-i18n="brand">برند</div><select id="brand"></select></div>
+<div><div class="info" data-i18n="model">مدل گوشی</div><select id="phone"></select></div>
+</div>
+<div class="info" id="phoneInfo"></div>
+</section>
+
+<section class="card">
+<h2 data-i18n="styleTitle">🎮 سبک بازی</h2>
+<div class="opts" id="style">
+<button class="on" data-v="rush" data-fa="🔥 راش" data-en="🔥 Rush">🔥 راش</button>
+<button data-v="balanced" data-fa="⚖️ متعادل" data-en="⚖️ Balanced">⚖️ متعادل</button>
+<button data-v="precise" data-fa="🎯 دقیق" data-en="🎯 Precise">🎯 دقیق</button>
+</div>
+</section>
+
+<section class="card">
+<h2 data-i18n="fingerTitle">🖐 تعداد انگشت</h2>
+<div class="opts" id="fingers">
+<button data-v="2" data-fa="۲ انگشت" data-en="2 Fingers">۲ انگشت</button>
+<button class="on" data-v="3" data-fa="۳ انگشت" data-en="3 Fingers">۳ انگشت</button>
+<button data-v="4" data-fa="۴ انگشت" data-en="4 Fingers">۴ انگشت</button>
+</div>
+</section>
+
+<section class="card">
+<h2 data-i18n="expTitle">⭐ تجربه بازی</h2>
+<div class="opts" id="experience">
+<button data-v="beginner" data-fa="تازه‌کار" data-en="Beginner">تازه‌کار</button>
+<button class="on" data-v="pro" data-fa="حرفه‌ای" data-en="Pro">حرفه‌ای</button>
+</div>
+</section>
+
+<section class="card">
+<h2 data-i18n="dragTitle">👆 میزان کشیدن دکمه تیر</h2>
+<div class="opts" id="drag">
+<button data-v="short" data-fa="کم" data-en="Short">کم</button>
+<button class="on" data-v="normal" data-fa="متوسط" data-en="Normal">متوسط</button>
+<button data-v="long" data-fa="زیاد" data-en="Long">زیاد</button>
+</div>
+</section>
+
+<section class="card">
+<h2 data-i18n="manualTitle">🛠 مشخصات دستی (برای گوشی‌های دیگر)</h2>
+<p class="sub" data-i18n="manualDesc">اگر مدل گوشی در فهرست نبود، مشخصات تقریبی دستگاهت را انتخاب کن.</p>
+<div class="grid2">
+<div><div class="info" data-i18n="power">قدرت گوشی</div><select id="manualPower"><option value="l">اقتصادی</option><option value="m" selected>متوسط</option><option value="h">قوی</option></select></div>
+<div><div class="info" data-i18n="refresh">نرخ نوسازی صفحه</div><select id="manualHz"><option>60</option><option>90</option><option selected>120</option><option>144</option><option>165</option><option>180</option></select></div>
+</div>
+<div class="field">
+<label><span data-i18n="screen">اندازه صفحه (اینچ)</span><output id="screenOut">6.6</output></label>
+<input id="screen" type="range" min="4.5" max="13" step=".1" value="6.6">
+</div>
+</section>
+
+<section class="card">
+<h2 data-i18n="extraTitle">⚙️ تنظیمات بیشتر</h2>
+<div class="field">
+<label><span data-i18n="currentSens">سنس فعلی عمومی</span><output id="currentOut">100</output></label>
+<input id="current" type="range" min="0" max="200" value="100">
+</div>
+<p class="sub" data-i18n="currentDesc">این مقدار برای پیشنهاد تغییر تدریجی استفاده می‌شود؛ سنس خروجی همچنان در بازه ۰ تا ۲۰۰ است.</p>
+</section>
+
+<button class="primary" id="generate" data-i18n="generate">🎯 ساخت سنس اختصاصی</button>
+
+<section class="card result" id="result">
+<div id="capture">
+<div class="result-head">
+<strong>FREE STYLE SENSI</strong>
+<span data-i18n="shareCard">YOUR PERSONAL HEADSHOT SETTINGS</span>
+<div id="deviceLine" class="info"></div>
+</div>
+<h2 data-i18n="resultTitle">🔥 سنس پیشنهادی شما</h2>
+<div id="stats"></div>
+<div class="meta"><span data-i18n="fireSize">سایز دکمه تیر</span><b id="fire"></b></div>
+<div class="meta"><span data-i18n="opacity">شفافیت دکمه تیر</span><b id="opacity"></b></div>
+<div class="meta"><span>DPI</span><b id="dpi"></b></div>
+<div class="info" style="text-align:center;margin-top:12px">FREE STYLE SENSI · 2026 PRO</div>
+</div>
+<div class="actions">
+<button id="saveImage" data-i18n="saveImage">📸 ذخیره تصویر سنس</button>
+<button id="copy" data-i18n="copy">📋 کپی تنظیمات</button>
+</div>
+<div style="margin-top:17px">
+<h2 data-i18n="feedbackTitle">🧪 اصلاح بعد از تست</h2>
+<p class="sub" data-i18n="feedbackDesc">در Training تست کن و نتیجه را بزن تا پیشنهاد سنس اصلاح شود.</p>
+<div class="opts feedback" id="feedback">
+<button data-v="high" data-fa="تیر از سر رد می‌شود" data-en="Overshoots head">تیر از سر رد می‌شود</button>
+<button data-v="low" data-fa="تیر به بدن می‌خورد" data-en="Hits body">تیر به بدن می‌خورد</button>
+<button data-v="good" data-fa="عالیه 👌" data-en="Good 👌">عالیه 👌</button>
+</div>
+</div>
+</section>
+
+<section class="card">
+<h2 data-i18n="tipsTitle">💡 نکته‌های مهم</h2>
+<div class="info" data-i18n="tips">این ابزار نقطه شروع پیشنهادی می‌دهد، نه تضمین هدشات. سنس را در Training تست کن و هر بار فقط یک مقدار را تغییر بده. DPI فقط در دستگاه‌هایی قابل تغییر است که این امکان را دارند.</div>
+</section>
+
+<section class="card">
+<h2 data-i18n="supportTitle">💬 پشتیبانی</h2>
+<a href="https://t.me/Senssuport" style="display:block;text-align:center;padding:13px;background:#167eb5;color:white;border-radius:11px;text-decoration:none">Telegram @Senssuport</a>
+</section>
+<footer class="foot">FREE STYLE SENSI · 2026</footer>
+
+<script>
+const DB={
+"Samsung":[
+["Galaxy S26 Ultra","h",6.9,120],["Galaxy S26+","h",6.7,120],["Galaxy S26","h",6.3,120],
+["Galaxy Z Fold8 Ultra","h",7.6,120],["Galaxy Z Fold8","h",7.6,120],["Galaxy Z Flip8","h",6.9,120],
+["Galaxy A57 5G","m",6.6,120],["Galaxy A37 5G","m",6.6,120],["Galaxy A27 5G","m",6.7,120],["Galaxy A07","l",6.7,90],
+["Galaxy S25 Ultra","h",6.9,120],["Galaxy S25+","h",6.7,120],["Galaxy S25","h",6.2,120],["Galaxy S25 FE","m",6.7,120],
+["Galaxy S24 Ultra","h",6.8,120],["Galaxy S24+","h",6.7,120],["Galaxy S24","h",6.2,120],
+["Galaxy A56","m",6.7,120],["Galaxy A55","m",6.6,120],["Galaxy A36","m",6.7,120],["Galaxy A35","m",6.6,120],
+["Galaxy A26","m",6.7,120],["Galaxy A25","m",6.5,120],["Galaxy A17","l",6.7,90],["Galaxy A16","l",6.7,90],
+["Galaxy A15","l",6.5,90],["Galaxy A14","l",6.6,90],["Galaxy A13","l",6.6,60],["Galaxy A12","l",6.5,60],
+["Galaxy M56","m",6.7,120],["Galaxy M55","m",6.7,120],["Galaxy M35","m",6.6,120],["Galaxy F70 5G","m",6.7,120]
+],
+"Xiaomi / Redmi / POCO":[
+["Xiaomi 17 Ultra","h",6.9,120],["Xiaomi 17","h",6.3,120],["Xiaomi 17T Pro","h",6.8,144],["Xiaomi 17T","h",6.7,120],
+["Xiaomi 15 Ultra","h",6.7,120],["Xiaomi 15","h",6.4,120],["Xiaomi 15T Pro","h",6.8,144],["Xiaomi 15T","m",6.8,120],
+["Xiaomi 14 Ultra","h",6.7,120],["Xiaomi 14","h",6.4,120],["Xiaomi 14T Pro","h",6.7,144],["Xiaomi 14T","m",6.7,144],
+["Redmi Note 17 Pro Max","m",6.8,120],["Redmi Note 17 Pro","m",6.7,120],["Redmi Note 17","m",6.7,120],
+["Redmi Note 15 Pro+","m",6.8,120],["Redmi Note 15 Pro","m",6.8,120],["Redmi Note 15","m",6.8,120],
+["Redmi Note 14 Pro+","m",6.7,120],["Redmi Note 14 Pro","m",6.7,120],["Redmi Note 14","m",6.7,120],
+["Redmi 17","l",6.8,120],["Redmi 17C","l",6.8,90],["Redmi 15","l",6.9,120],["Redmi 15C","l",6.9,120],
+["POCO F9 Ultra","h",6.8,144],["POCO F9 Pro","h",6.7,144],["POCO F8 Ultra","h",6.8,144],["POCO F8 Pro","h",6.7,120],
+["POCO F7 Ultra","h",6.7,120],["POCO F7 Pro","h",6.7,120],["POCO F7","h",6.8,120],["POCO F6","h",6.7,120],
+["POCO X8 Pro Max","h",6.8,144],["POCO X8 Pro","h",6.6,120],["POCO X8","m",6.7,120],["POCO X7 Pro","h",6.7,120],
+["POCO X7","m",6.7,120],["POCO M8 Pro","m",6.7,120],["POCO M8","m",6.7,120],["POCO C85","l",6.9,120]
+],
+"Apple iPhone":[
+["iPhone Duo","h",7.0,120],["iPhone 18 Pro Max","h",6.9,120],["iPhone 18 Pro","h",6.3,120],
+["iPhone Air","h",6.5,120],["iPhone 17 Pro Max","h",6.9,120],["iPhone 17 Pro","h",6.3,120],
+["iPhone 17","h",6.3,120],["iPhone 17e","h",6.1,60],["iPhone 16 Pro Max","h",6.9,120],
+["iPhone 16 Pro","h",6.3,120],["iPhone 16 Plus","h",6.7,60],["iPhone 16","h",6.1,60],
+["iPhone 15 Pro Max","h",6.7,120],["iPhone 15 Pro","h",6.1,120],["iPhone 15","h",6.1,60],
+["iPhone 14 Pro Max","h",6.7,120],["iPhone 14 Pro","h",6.1,120],["iPhone 14","h",6.1,60],
+["iPhone 13 Pro Max","h",6.7,120],["iPhone 13 Pro","h",6.1,120],["iPhone 13","h",6.1,60],
+["iPhone 12","h",6.1,60],["iPhone 11","m",6.1,60],["iPhone XR","m",6.1,60]
+],
+"Google Pixel":[
+["Pixel 10 Pro XL","h",6.8,120],["Pixel 10 Pro","h",6.3,120],["Pixel 10","h",6.3,120],["Pixel 10a","m",6.3,120],
+["Pixel 9 Pro XL","h",6.8,120],["Pixel 9 Pro","h",6.3,120],["Pixel 9","h",6.3,120],["Pixel 9a","m",6.3,120],
+["Pixel 8 Pro","h",6.7,120],["Pixel 8","m",6.2,120],["Pixel 7a","m",6.1,90]
+],
+"OnePlus":[
+["OnePlus 15","h",6.8,165],["OnePlus 15T","h",6.3,165],["OnePlus 15R","h",6.8,165],
+["OnePlus 13","h",6.8,120],["OnePlus 13R","h",6.8,120],["OnePlus 12","h",6.8,120],
+["OnePlus Nord 5","m",6.8,144],["OnePlus Nord 4","m",6.7,120],["OnePlus Nord CE5","m",6.7,120]
+],
+"OPPO":[
+["OPPO Find X10 Pro Max","h",6.8,120],["OPPO Find X10","h",6.6,120],["OPPO Find X9","h",6.6,120],
+["OPPO Reno 15 Pro","m",6.8,120],["OPPO Reno 15","m",6.6,120],["OPPO Reno 14 Pro","m",6.8,120],
+["OPPO Reno 14","m",6.6,120],["OPPO Reno 13","m",6.6,120],["OPPO A6 Pro","l",6.7,120],
+["OPPO A6","l",6.7,90],["OPPO A5","l",6.7,90],["OPPO A78","l",6.4,90]
+],
+"vivo / iQOO":[
+["vivo X300","h",6.3,120],["vivo X300 Pro","h",6.8,120],["vivo V70","m",6.7,120],["vivo V70 Elite","h",6.7,120],
+["vivo V60","m",6.7,120],["vivo V50","m",6.8,120],["vivo Y500i","l",6.7,120],["vivo Y39","l",6.6,120],
+["iQOO 15 Ultra","h",6.8,144],["iQOO 15R","h",6.7,144],["iQOO Z11 Turbo","h",6.7,144],["iQOO Z11x","m",6.7,120]
+],
+"Realme":[
+["Realme 16 Pro+","h",6.8,144],["Realme 16 Pro","m",6.8,120],["Realme 16","m",6.7,120],
+["Realme 15 Pro","m",6.8,120],["Realme 15","m",6.8,120],["Realme 14 Pro+","m",6.8,120],
+["Realme GT 8 Pro","h",6.8,144],["Realme GT 7 Pro","h",6.8,120],["Realme 13 Pro","m",6.7,120],
+["Realme 12","m",6.7,90],["Realme C75","l",6.7,90],["Realme C67","l",6.7,90],["Realme C55","l",6.7,90]
+],
+"Infinix / Tecno":[
+["Infinix GT 50 Pro","h",6.8,144],["Infinix GT 30 Pro","m",6.7,144],["Infinix Note Edge","m",6.8,120],
+["Infinix Note 50 Pro","m",6.8,144],["Infinix Hot 60","l",6.7,120],["Infinix Hot 50","l",6.8,120],
+["Infinix Smart 20","l",6.7,90],["Tecno Camon 50 Pro","m",6.8,120],["Tecno Camon 50","m",6.8,120],
+["Tecno Spark 50","l",6.7,120],["Tecno Spark Go 3","l",6.7,90],["Tecno Pova 7","m",6.8,144],
+["Tecno Spark 40","l",6.7,120],["Tecno Camon 30","m",6.8,120]
+],
+"Motorola / Honor / Nothing / Huawei":[
+["Motorola Edge 70","h",6.7,120],["Moto G17","l",6.7,90],["Moto G96","m",6.7,120],["Moto G85","m",6.7,120],
+["Honor Magic8 RSR","h",6.8,120],["Honor Magic8 Pro","h",6.7,120],["Honor 400","m",6.6,120],
+["Honor X80i","m",6.7,120],["Honor X7b","l",6.8,90],["Nothing Phone (4a) Pro","m",6.8,120],
+["Nothing Phone (4a)","m",6.8,120],["Nothing Phone (3a)","m",6.8,120],
+["Huawei Pura 80 Pro","h",6.8,120],["Huawei Mate 80 Pro","h",6.8,120],["Huawei Enjoy 90 Plus","m",6.7,120]
+],
+"سایر / Other":[
+["گوشی اقتصادی / Entry-level","l",6.5,60],["گوشی میان‌رده / Mid-range","m",6.6,90],
+["گوشی پرچمدار / Flagship","h",6.7,120],["تبلت / Tablet","h",10,60]
+]
+};
+
+const BASE={rush:[190,184,176,160,105,145],balanced:[182,176,166,150,95,135],precise:[170,164,154,138,85,125]};
+const NAMES={fa:["عمومی (General)","رد دات (Red Dot)","اسکوپ ۲x","اسکوپ ۴x","اسنایپر (AWM)","نگاه آزاد"],en:["General","Red Dot","2x Scope","4x Scope","Sniper (AWM)","Free Look"]};
+const TXT={
+fa:{subtitle:"سنس هوشمند هدشات فری فایر • نسخه حرفه‌ای ۲۰۲۶",deviceTitle:"📱 انتخاب برند و مدل گوشی",brand:"برند",model:"مدل گوشی",styleTitle:"🎮 سبک بازی",fingerTitle:"🖐 تعداد انگشت",expTitle:"⭐ تجربه بازی",dragTitle:"👆 میزان کشیدن دکمه تیر",manualTitle:"🛠 مشخصات دستی (برای گوشی‌های دیگر)",manualDesc:"اگر مدل گوشی در فهرست نبود، مشخصات تقریبی دستگاهت را انتخاب کن.",power:"قدرت گوشی",refresh:"نرخ نوسازی صفحه",screen:"اندازه صفحه (اینچ)",extraTitle:"⚙️ تنظیمات بیشتر",currentSens:"سنس فعلی عمومی",currentDesc:"این مقدار برای پیشنهاد تغییر تدریجی استفاده می‌شود؛ سنس خروجی همچنان در بازه ۰ تا ۲۰۰ است.",generate:"🎯 ساخت سنس اختصاصی",shareCard:"کارت تنظیمات اختصاصی هدشات",resultTitle:"🔥 سنس پیشنهادی شما",fireSize:"سایز دکمه تیر",opacity:"شفافیت دکمه تیر",saveImage:"📸 ذخیره تصویر سنس",copy:"📋 کپی تنظیمات",feedbackTitle:"🧪 اصلاح بعد از تست",feedbackDesc:"در Training تست کن و نتیجه را بزن تا پیشنهاد سنس اصلاح شود.",tipsTitle:"💡 نکته‌های مهم",tips:"این ابزار نقطه شروع پیشنهادی می‌دهد، نه تضمین هدشات. سنس را در Training تست کن و هر بار فقط یک مقدار را تغییر بده. DPI فقط در دستگاه‌هایی قابل تغییر است که این امکان را دارند.",supportTitle:"💬 پشتیبانی",search:"جست‌وجوی مدل گوشی...",powerNames:["اقتصادی","متوسط","قوی"],missing:"مدلی پیدا نشد؛ از مشخصات دستی استفاده کن.",saved:"تصویر سنس ذخیره شد ✓",copyDone:"کپی شد ✓",needGenerate:"اول سنس را بساز."},
+en:{subtitle:"Smart Free Fire headshot sensitivity • 2026 Pro Edition",deviceTitle:"📱 Choose phone brand and model",brand:"Brand",model:"Phone model",styleTitle:"🎮 Play style",fingerTitle:"🖐 Finger count",expTitle:"⭐ Experience",dragTitle:"👆 Fire-button drag distance",manualTitle:"🛠 Manual device profile (other phones)",manualDesc:"If your model is not listed, choose approximate device specifications.",power:"Device performance",refresh:"Display refresh rate",screen:"Screen size (inches)",extraTitle:"⚙️ More settings",currentSens:"Current General sensitivity",currentDesc:"Used as a gradual-adjustment reference. Output values stay between 0 and 200.",generate:"🎯 Generate my sensitivity",shareCard:"YOUR PERSONAL HEADSHOT SETTINGS",resultTitle:"🔥 Your suggested sensitivity",fireSize:"Fire button size",opacity:"Fire button opacity",saveImage:"📸 Save sensitivity image",copy:"📋 Copy settings",feedbackTitle:"🧪 Fine-tune after testing",feedbackDesc:"Test in Training and choose the result to adjust the suggestion.",tipsTitle:"💡 Important tips",tips:"This tool provides a suggested starting point, not a headshot guarantee. Test in Training and change only one value at a time. DPI is adjustable only on supported devices.",supportTitle:"💬 Support",search:"Search phone model...",powerNames:["Entry-level","Mid-range","Flagship"],missing:"No model found; use the manual device profile.",saved:"Sensitivity image saved ✓",copyDone:"Copied ✓",needGenerate:"Generate sensitivity first."}
+};
+let lang="fa",state={brand:"Samsung",phone:0,style:"rush",fingers:"3",experience:"pro",drag:"normal",current:100,screen:6.6,manualPower:"m",manualHz:120,values:[],fire:55};
+const $=id=>document.getElementById(id);
+function t(k){return TXT[lang][k]||k}
+function setLang(l){
+lang=l;document.documentElement.lang=l;document.documentElement.dir=l==="fa"?"rtl":"ltr";
+$("faBtn").classList.toggle("on",l==="fa");$("enBtn").classList.toggle("on",l==="en");
+document.querySelectorAll("[data-i18n]").forEach(el=>{let k=el.dataset.i18n;el.textContent=t(k)});
+document.querySelectorAll("[data-placeholder]").forEach(el=>el.placeholder=t(el.dataset.placeholder));
+document.querySelectorAll(".opts button[data-fa]").forEach(b=>b.textContent=b.dataset[l]);
+$("manualPower").options[0].text=t("powerNames")[0];$("manualPower").options[1].text=t("powerNames")[1];$("manualPower").options[2].text=t("powerNames")[2];
+fillBrands();fillPhones();
+if($("result").classList.contains("show"))renderStats();
+}
+function fillBrands(){
+let old=state.brand;$("brand").innerHTML="";
+Object.keys(DB).forEach(name=>{let o=document.createElement("option");o.value=name;o.textContent=name;$("brand").appendChild(o)});
+if(DB[old])state.brand=old;$("brand").value=state.brand;
+}
+function fillPhones(){
+let list=DB[state.brand]||[];let q=$("search").value.trim().toLowerCase();
+let filtered=list.map((p,i)=>({p,i})).filter(x=>x.p[0].toLowerCase().includes(q));
+$("phone").innerHTML="";
+filtered.forEach(x=>{let o=document.createElement("option");o.value=x.i;o.textContent=x.p[0];$("phone").appendChild(o)});
+if(filtered.length){state.phone=filtered[0].i;$("phone").value=state.phone;updatePhone()}
+else{$("phoneInfo").textContent=t("missing");state.phone=0}
+}
+function updatePhone(){
+let p=DB[state.brand][state.phone];if(!p)return;
+state.manualPower=p[1];state.manualHz=p[3];state.screen=p[2];
+$("manualPower").value=p[1];$("manualHz").value=p[3];$("screen").value=p[2];$("screenOut").textContent=p[2];
+let tier=lang==="fa"?({l:"اقتصادی",m:"میان‌رده",h:"پرچمدار"}[p[1]]):({l:"Entry-level",m:"Mid-range",h:"Flagship"}[p[1]]);
+$("phoneInfo").textContent=(lang==="fa"?"رده دستگاه: ":"Device tier: ")+tier+" | "+p[2]+" inch | "+p[3]+" Hz";
+}
+function bindGroup(id,key){$(id).addEventListener("click",e=>{let b=e.target.closest("button");if(!b)return;state[key]=b.dataset.v;$(id).querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));});}
+function clamp(n){return Math.max(0,Math.min(200,Math.round(n)))}
+function calculate(){
+let p=DB[state.brand][state.phone]||["Manual device",state.manualPower,state.screen,state.manualHz];
+let tier=state.manualPower||p[1],hz=Number(state.manualHz)||p[3],inch=Number(state.screen)||p[2];
+let delta=({l:5,m:0,h:-2})[tier]+(hz<=60?3:hz>=120?-2:0)+(inch>=9?-8:inch<6.3?3:inch>6.8?-3:0)+({"2":4,"3":0,"4":-3})[state.fingers]+(state.experience==="beginner"?-5:0)+({short:-7,normal:0,long:8})[state.drag];
+let referenceShift=Math.round((state.current-100)*0.12);
+let vals=BASE[state.style].map(v=>clamp(v+delta+referenceShift));
+let fire=({"2":60,"3":55,"4":50})[state.fingers]+({rush:5,balanced:0,precise:-3})[state.style]+({short:-3,normal:0,long:4})[state.drag]+(state.experience==="beginner"?4:0)+(inch>=9?5:inch<6.3?-3:0);
+return {vals,fire:Math.max(30,Math.min(85,fire)),p,tier,hz,inch};
+}
+function renderStats(){
+$("stats").innerHTML="";
+state.values.forEach((v,i)=>{let div=document.createElement("div");div.className="stat";let label=NAMES[lang][i];div.innerHTML='<div class="stathead"><span>'+label+'</span><b>'+v+'</b></div><div class="track"><i style="width:'+(v/2)+'%"></i></div>';$("stats").appendChild(div)});
+}
+function render(){
+let r=calculate();state.values=r.vals;state.fire=r.fire;
+$("deviceLine").textContent=r.p[0]+" · "+r.hz+"Hz · "+r.inch+" inch";
+renderStats();$("fire").textContent=r.fire+"%";$("opacity").textContent=state.experience==="beginner"?"80%":"70%";
+$("dpi").textContent=({l:"360–420",m:"400–450",h:"450–500"})[r.tier];
+$("result").classList.add("show");$("result").scrollIntoView({behavior:"smooth",block:"start"});
+}
+$("brand").addEventListener("change",()=>{state.brand=$("brand").value;fillPhones()});
+$("phone").addEventListener("change",()=>{state.phone=Number($("phone").value);updatePhone()});
+$("search").addEventListener("input",fillPhones);
+$("manualPower").addEventListener("change",()=>state.manualPower=$("manualPower").value);
+$("manualHz").addEventListener("change",()=>state.manualHz=Number($("manualHz").value));
+$("screen").addEventListener("input",()=>{state.screen=Number($("screen").value);$("screenOut").textContent=state.screen});
+$("current").addEventListener("input",()=>{state.current=Number($("current").value);$("currentOut").textContent=state.current});
+bindGroup("style","style");bindGroup("fingers","fingers");bindGroup("experience","experience");bindGroup("drag","drag");
+$("generate").addEventListener("click",render);
+$("faBtn").addEventListener("click",()=>setLang("fa"));$("enBtn").addEventListener("click",()=>setLang("en"));
+$("copy").addEventListener("click",async()=>{
+if(!state.values.length){alert(t("needGenerate"));return}
+let lines=NAMES[lang].map((n,i)=>n+": "+state.values[i]).join("\n");
+lines+="\n"+t("fireSize")+": "+state.fire+"%\n"+t("opacity")+": "+$("opacity").textContent+"\nDPI: "+$("dpi").textContent;
+try{await navigator.clipboard.writeText(lines);$("copy").textContent=t("copyDone");setTimeout(()=>$("copy").textContent=t("copy"),1800)}
+catch(e){let ta=document.createElement("textarea");ta.value=lines;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove();$("copy").textContent=t("copyDone")}
+});
+$("saveImage").addEventListener("click",async()=>{
+if(!state.values.length){alert(t("needGenerate"));return}
+if(!window.html2canvas){alert("Image library did not load. Check your internet connection.");return}
+let btn=$("saveImage");btn.disabled=true;
+try{
+let canvas=await html2canvas($("capture"),{backgroundColor:"#100910",scale:2,useCORS:true});
+let link=document.createElement("a");link.download="FREE-STYLE-SENSI-2026.png";link.href=canvas.toDataURL("image/png");link.click();
+btn.textContent=t("saved");setTimeout(()=>{btn.textContent=t("saveImage");btn.disabled=false},2000);
+}catch(e){alert("Could not create image. Please try again.");btn.disabled=false}
+});
+$("feedback").addEventListener("click",e=>{
+let b=e.target.closest("button");if(!b||!state.values.length)return;
+if(b.dataset.v==="high")state.values=state.values.map(v=>clamp(v-4));
+if(b.dataset.v==="low")state.values=state.values.map(v=>clamp(v+4));
+renderStats();
+$("feedback").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));
+});
+fillBrands();fillPhones();$("brand").value=state.brand;setLang("fa");
+
+if("serviceWorker" in navigator){
+window.addEventListener("load",()=>{navigator.serviceWorker.register("sw.js").catch(()=>{})});
+}
+</script>
+</body>
+</html>
